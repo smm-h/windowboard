@@ -1,0 +1,9 @@
+{
+    "uuid": "windowboard@smmh.dev",
+    "name": "WindowBoard",
+    "description": "Two-tier window tiling for GNOME. Direct keybinds snap windows to 5 grid layouts (quadrants, strips, eighths) with a single keypress. Board Mode (Super+W) overlays a visual grid on all monitors -- drag windows into cells to snap, drag lines for unequal splits, click +/- buttons to change grid dimensions. Animated transitions, multi-monitor support, GNOME 45-50.",
+    "shell-version": ["45", "46", "47", "48", "49", "50"],
+    "url": "https://github.com/smm-h/windowboard",
+    "settings-schema": "org.gnome.shell.extensions.windowboard",
+    "session-modes": ["user"]
+}

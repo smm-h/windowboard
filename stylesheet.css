@@ -1,0 +1,33 @@
+/* Board Mode overlay background */
+.windowboard-overlay {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Grid divider lines */
+.windowboard-gridline {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+/* Snap zone highlight shown when dragging over a cell */
+.windowboard-snap-highlight {
+    border: 2px solid rgba(100, 150, 255, 0.7);
+    background: transparent;
+}
+
+/* Grid control widget buttons (+/-) */
+.windowboard-control-button {
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Grid control dimension label (e.g. "3x2") */
+.windowboard-control-label {
+    color: white;
+    font-size: 11px;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 3px;
+}

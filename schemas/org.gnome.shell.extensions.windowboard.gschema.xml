@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.windowboard"
+          path="/org/gnome/shell/extensions/windowboard/">
+
+    <!-- Quadrants (2x2 grid) — Ctrl+Super + A/S/Z/X, spatial layout:
+         A(NW) S(NE)
+         Z(SW) X(SE) -->
+    <key type="as" name="quad-nw">
+      <default><![CDATA[['<Control><Super>a']]]></default>
+      <summary>Quadrant: top-left</summary>
+    </key>
+    <key type="as" name="quad-ne">
+      <default><![CDATA[['<Control><Super>s']]]></default>
+      <summary>Quadrant: top-right</summary>
+    </key>
+    <key type="as" name="quad-sw">
+      <default><![CDATA[['<Control><Super>z']]]></default>
+      <summary>Quadrant: bottom-left</summary>
+    </key>
+    <key type="as" name="quad-se">
+      <default><![CDATA[['<Control><Super>x']]]></default>
+      <summary>Quadrant: bottom-right</summary>
+    </key>
+
+    <!-- Horizontal strips (1x4 grid) — Ctrl+Alt + 1/Q/A/Z, vertical column:
+         1 (top strip)
+         Q (second strip)
+         A (third strip)
+         Z (bottom strip) -->
+    <key type="as" name="strip-1">
+      <default><![CDATA[['<Control><Alt>1']]]></default>
+      <summary>Strip: top (25%)</summary>
+    </key>
+    <key type="as" name="strip-2">
+      <default><![CDATA[['<Control><Alt>q']]]></default>
+      <summary>Strip: upper-middle (25%)</summary>
+    </key>
+    <key type="as" name="strip-3">
+      <default><![CDATA[['<Control><Alt>a']]]></default>
+      <summary>Strip: lower-middle (25%)</summary>
+    </key>
+    <key type="as" name="strip-4">
+      <default><![CDATA[['<Control><Alt>z']]]></default>
+      <summary>Strip: bottom (25%)</summary>
+    </key>
+
+    <!-- H-Eighths (4x2 grid) — Ctrl+Shift+Super + ASDF/ZXCV, spatial layout:
+         A(r1c1) S(r1c2) D(r1c3) F(r1c4)
+         Z(r2c1) X(r2c2) C(r2c3) V(r2c4) -->
+    <key type="as" name="eighth-r1c1">
+      <default><![CDATA[['<Control><Shift><Super>a']]]></default>
+      <summary>Eighth: top row, column 1</summary>
+    </key>
+    <key type="as" name="eighth-r1c2">
+      <default><![CDATA[['<Control><Shift><Super>s']]]></default>
+      <summary>Eighth: top row, column 2</summary>
+    </key>
+    <key type="as" name="eighth-r1c3">
+      <default><![CDATA[['<Control><Shift><Super>d']]]></default>
+      <summary>Eighth: top row, column 3</summary>
+    </key>
+    <key type="as" name="eighth-r1c4">
+      <default><![CDATA[['<Control><Shift><Super>f']]]></default>
+      <summary>Eighth: top row, column 4</summary>
+    </key>
+    <key type="as" name="eighth-r2c1">
+      <default><![CDATA[['<Control><Shift><Super>z']]]></default>
+      <summary>Eighth: bottom row, column 1</summary>
+    </key>
+    <key type="as" name="eighth-r2c2">
+      <default><![CDATA[['<Control><Shift><Super>x']]]></default>
+      <summary>Eighth: bottom row, column 2</summary>
+    </key>
+    <key type="as" name="eighth-r2c3">
+      <default><![CDATA[['<Control><Shift><Super>c']]]></default>
+      <summary>Eighth: bottom row, column 3</summary>
+    </key>
+    <key type="as" name="eighth-r2c4">
+      <default><![CDATA[['<Control><Shift><Super>v']]]></default>
+      <summary>Eighth: bottom row, column 4</summary>
+    </key>
+
+    <!-- Vertical strips (4x1 grid) — Alt+Super + Z/X/C/V, spatial layout:
+         Z(1) X(2) C(3) V(4) -->
+    <key type="as" name="vstrip-1">
+      <default><![CDATA[['<Alt><Super>z']]]></default>
+      <summary>Vertical strip: column 1 (25%)</summary>
+    </key>
+    <key type="as" name="vstrip-2">
+      <default><![CDATA[['<Alt><Super>x']]]></default>
+      <summary>Vertical strip: column 2 (25%)</summary>
+    </key>
+    <key type="as" name="vstrip-3">
+      <default><![CDATA[['<Alt><Super>c']]]></default>
+      <summary>Vertical strip: column 3 (25%)</summary>
+    </key>
+    <key type="as" name="vstrip-4">
+      <default><![CDATA[['<Alt><Super>v']]]></default>
+      <summary>Vertical strip: column 4 (25%)</summary>
+    </key>
+
+    <!-- V-Eighths (2x4 grid) — Ctrl+Alt+Shift+Super + 1/2/Q/W/A/S/Z/X:
+         1(r1c1) 2(r1c2)
+         Q(r2c1) W(r2c2)
+         A(r3c1) S(r3c2)
+         Z(r4c1) X(r4c2) -->
+    <key type="as" name="veighth-r1c1">
+      <default><![CDATA[['<Control><Alt><Shift><Super>1']]]></default>
+      <summary>V-eighth: row 1, column 1</summary>
+    </key>
+    <key type="as" name="veighth-r1c2">
+      <default><![CDATA[['<Control><Alt><Shift><Super>2']]]></default>
+      <summary>V-eighth: row 1, column 2</summary>
+    </key>
+    <key type="as" name="veighth-r2c1">
+      <default><![CDATA[['<Control><Alt><Shift><Super>q']]]></default>
+      <summary>V-eighth: row 2, column 1</summary>
+    </key>
+    <key type="as" name="veighth-r2c2">
+      <default><![CDATA[['<Control><Alt><Shift><Super>w']]]></default>
+      <summary>V-eighth: row 2, column 2</summary>
+    </key>
+    <key type="as" name="veighth-r3c1">
+      <default><![CDATA[['<Control><Alt><Shift><Super>a']]]></default>
+      <summary>V-eighth: row 3, column 1</summary>
+    </key>
+    <key type="as" name="veighth-r3c2">
+      <default><![CDATA[['<Control><Alt><Shift><Super>s']]]></default>
+      <summary>V-eighth: row 3, column 2</summary>
+    </key>
+    <key type="as" name="veighth-r4c1">
+      <default><![CDATA[['<Control><Alt><Shift><Super>z']]]></default>
+      <summary>V-eighth: row 4, column 1</summary>
+    </key>
+    <key type="as" name="veighth-r4c2">
+      <default><![CDATA[['<Control><Alt><Shift><Super>x']]]></default>
+      <summary>V-eighth: row 4, column 2</summary>
+    </key>
+
+    <!-- Board Mode -->
+    <key type="as" name="board-mode-toggle">
+      <default><![CDATA[['<Super>w']]]></default>
+      <summary>Toggle Board Mode</summary>
+    </key>
+    <key type="u" name="board-grid-columns">
+      <default>2</default>
+      <summary>Board Mode column count</summary>
+    </key>
+    <key type="u" name="board-grid-rows">
+      <default>2</default>
+      <summary>Board Mode row count</summary>
+    </key>
+    <key type="as" name="board-vertical-lines">
+      <default><![CDATA[['0.5']]]></default>
+      <summary>Board Mode vertical line positions (0.0-1.0)</summary>
+    </key>
+    <key type="as" name="board-horizontal-lines">
+      <default><![CDATA[['0.5']]]></default>
+      <summary>Board Mode horizontal line positions (0.0-1.0)</summary>
+    </key>
+
+    <!-- Animation -->
+    <key type="b" name="animation-enabled">
+      <default>true</default>
+      <summary>Enable tiling animation</summary>
+    </key>
+    <key type="u" name="animation-duration">
+      <default>200</default>
+      <summary>Animation duration in milliseconds</summary>
+    </key>
+
+  </schema>
+</schemalist>
